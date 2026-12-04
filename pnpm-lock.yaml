@@ -5,7 +5,7 @@ settings:
   excludeLinksFromLockfile: false
 
 overrides:
-  undici: 8.13.1
+  undici: 8.14.0
   minimatch@3: 3.1.5
   braces: 3.0.3
   picomatch@2: 2.3.2
@@ -2237,8 +2237,8 @@ packages:
   underscore@1.13.8:
     resolution: {integrity: sha512-DXtD3ZtEQzc7M8m4cXotyHR+FAS18C64asBYY5vqZexfYryNNnDc02W4hKg3rdQuqOYas1jkseX0+nZXjTXnvQ==}
 
-  undici@8.13.1:
-    resolution: {integrity: sha512-Kt7EaPjh0s93lJH/PmW3d5rhkcpUa6fS3jqZ7+YGxNd9L7Xy/i827xe4C2uhhq+pJebM4tQOl5AgHmW11G5Skg==}
+  undici@8.14.0:
+    resolution: {integrity: sha512-MqM6wqORYo0jb1WFUwFKZTFWFz6VeBMPj9op5Hq+RvlrQjISQCyLEfx5+/iqOLWC/LL1HliJ5t0NP1BgYpXeVQ==}
     engines: {node: '>=22.19.0'}
 
   unicorn-magic@0.3.0:
@@ -4505,7 +4505,7 @@ snapshots:
       semver: 7.8.6
       tar: 7.5.23
       tinyglobby: 0.2.13
-      undici: 8.13.1
+      undici: 8.14.0
       which: 7.0.0
     optional: true
 
@@ -5102,7 +5102,7 @@ snapshots:
 
   underscore@1.13.8: {}
 
-  undici@8.13.1:
+  undici@8.14.0:
     optional: true
 
   unicorn-magic@0.3.0: {}
