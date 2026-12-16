@@ -6,7 +6,7 @@ settings:
 
 overrides:
   undici: 8.14.1
-  minimatch@3: 11.0.12
+  minimatch@3: 11.0.13
   braces: 3.0.3
   picomatch@2: 4.0.7
   picomatch@4: 4.0.7
@@ -1678,6 +1678,10 @@ packages:
 
   minimatch@11.0.12:
     resolution: {integrity: sha512-dGyog28vhmnAFXZovYZ1g2HRZoWBXiVSkNSttBGkPU/1u33JN7ZX/iY+xsXbrDcTkkFfeG9kLrJ89IuHZvoxRg==}
+    engines: {node: 20 || >=22}
+
+  minimatch@11.0.13:
+    resolution: {integrity: sha512-TWcAlkmh2ownNpGJH476QHAIPg4OOf/tp1RsGS6xsvdc9xmrhRvImOZamqTrcW6z22e/DAuMnGwGPS0loIE88w==}
     engines: {node: 20 || >=22}
 
   minimist@1.2.8:
@@ -3779,7 +3783,7 @@ snapshots:
     dependencies:
       inflight: 1.0.6
       inherits: 2.0.4
-      minimatch: 11.0.12
+      minimatch: 11.0.13
       once: 1.4.0
       path-is-absolute: 1.0.1
     optional: true
@@ -4401,6 +4405,12 @@ snapshots:
     dependencies:
       '@isaacs/nonrecursive-glob-match': 1.1.0
       brace-expansion: 5.1.4
+
+  minimatch@11.0.13:
+    dependencies:
+      '@isaacs/nonrecursive-glob-match': 1.1.0
+      brace-expansion: 5.1.4
+    optional: true
 
   minimist@1.2.8: {}
 
